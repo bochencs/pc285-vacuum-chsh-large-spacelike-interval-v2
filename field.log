@@ -1,0 +1,17 @@
+PC-000285 statement SHA-256 3de26ec820bb7eb0262a8f5cd8a1124fb5d80c891d7675620f1d49fb7dee1667
+binding starts at line 219
+'Cylinder285.cylOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.cylNonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.fronts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.centerDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cylinder285.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field285.generated_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field285.local_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field285.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field285.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS conditional statement with the original positive conclusion

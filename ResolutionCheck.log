@@ -1,0 +1,28 @@
+'chsh_violation_at_arbitrarily_large_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+chsh_violation_at_arbitrarily_large_separation (m : ℝ) :
+  0 < m →
+    ∀ (d : ℝ),
+      0 < d →
+        ∃ H x x_1,
+          ∃ (x_2 : CompleteSpace H),
+            ∃ V O₁ O₂,
+              IsOpen O₁ ∧
+                O₁.Nonempty ∧
+                  IsOpen O₂ ∧
+                    O₂.Nonempty ∧
+                      SpacelikeSeparatedAtLeast d O₁ O₂ ∧
+                        ∃ A₀ A₁ B₀ B₁,
+                          A₀ ∈ localAlgebra V O₁ ∧
+                            A₁ ∈ localAlgebra V O₁ ∧
+                              B₀ ∈ localAlgebra V O₂ ∧
+                                B₁ ∈ localAlgebra V O₂ ∧
+                                  IsSelfAdjoint A₀ ∧
+                                    IsSelfAdjoint A₁ ∧
+                                      IsSelfAdjoint B₀ ∧
+                                        IsSelfAdjoint B₁ ∧
+                                          ‖A₀‖ ≤ 1 ∧
+                                            ‖A₁‖ ≤ 1 ∧ ‖B₀‖ ≤ 1 ∧ ‖B₁‖ ≤ 1 ∧ 2 < |chshVacuumValue V A₀ A₁ B₀ B₁|
+'PC285.matched_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC285.massive_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC285.bell_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC285.Packet.moment_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

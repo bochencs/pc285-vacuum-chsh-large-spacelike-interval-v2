@@ -1,0 +1,20 @@
+{
+  "id": "PC-000285",
+  "title": "CHSH violation by the massive free scalar vacuum at large separation",
+  "statement": "Consider the vacuum of a free real scalar field of positive mass in 3+1-dimensional Minkowski spacetime. At each of two spacelike separated regions, choose two observables from its local algebra, each with outcomes bounded in magnitude by one. The CHSH expression is the sum of three vacuum cross-correlations minus the fourth, with absolute value at most two in a local hidden-variable model. Can a choice of regions and observables give an unconditioned vacuum value greater than two when the minimum spacelike interval between the two regions is arbitrarily large? The sizes or geometries of the measurement regions may vary with separation.",
+  "sources": [
+    {
+      "title": "IQOQI Vienna Open Quantum Problems, Problem 12: Bell Inequalities for long range vacuum correlations (accessed 2026-11-29)",
+      "venue": "Open Quantum Problems, IQOQI Vienna",
+      "year": 2002,
+      "url": "https://oqp.iqoqi.oeaw.ac.at/bell-inequalities-for-long-range-vacuum-correlations/",
+      "role": "posed"
+    },
+    {
+      "venue": "Physical Superintelligence preprint",
+      "year": 2026,
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/oqp-batch-2026/7049357c42a8fe85262da08fdc10d57b4d9e67a0/oqp12-vacuum-bell-correlations/paper/oqp12-vacuum-bell-correlations.pdf",
+      "role": "progress"
+    }
+  ]
+}

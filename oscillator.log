@@ -1,0 +1,37 @@
+q=0.50 Y=  10 score=0.9213765729 r^2 ratio=0.59329533 failure=0.003901
+q=0.50 Y=  20 score=2.1068423708 r^2 ratio=0.89795809 failure=0.0003075
+q=0.50 Y=  40 score=2.6271402529 r^2 ratio=1.00194564 failure=8.728e-07
+q=0.50 Y=  80 score=2.7773880541 r^2 ratio=1.01622870 failure=2.331e-12
+q=0.50 Y= 160 score=2.8157218219 r^2 ratio=1.01189095 failure=9.417e-24
+q=0.50 Y= 320 score=2.8252665747 r^2 ratio=1.00686526 failure=1.164e-46
+q=0.50 Y= 640 score=2.8276395038 r^2 ratio=1.00365838 failure=1.55e-92
+q=0.50 Y=1280 score=2.8282305674 r^2 ratio=1.00188503 failure=2.57e-184
+q=0.50 Y=2560 score=2.8283780310 r^2 ratio=1.00095640 failure=0
+q=0.30 Y=  10 score=1.4436424270 r^2 ratio=0.72028677 failure=0.04422
+q=0.30 Y=  20 score=2.3278793983 r^2 ratio=1.04142660 failure=0.01978
+q=0.30 Y=  40 score=2.7033540629 r^2 ratio=1.04089506 failure=0.001126
+q=0.30 Y=  80 score=2.7977917954 r^2 ratio=1.01982513 failure=2.095e-06
+q=0.30 Y= 160 score=2.8208216287 r^2 ratio=1.01272305 failure=5.61e-12
+q=0.30 Y= 320 score=2.8265363644 r^2 ratio=1.00706992 failure=3.553e-23
+q=0.30 Y= 640 score=2.8279560122 r^2 ratio=1.00370906 failure=1.341e-45
+q=0.30 Y=1280 score=2.8283095592 r^2 ratio=1.00189764 failure=1.852e-90
+q=0.30 Y=2560 score=2.8283977609 r^2 ratio=1.00095954 failure=3.481e-180
+q=0.15 Y=  10 score=0.9984068548 r^2 ratio=1.21643888 failure=0.4338
+q=0.15 Y=  20 score=1.6112940094 r^2 ratio=3.23617847 failure=0.3475
+q=0.15 Y=  40 score=2.3000138386 r^2 ratio=5.61989375 failure=0.1583
+q=0.15 Y=  80 score=2.7245046437 r^2 ratio=4.42103420 failure=0.0285
+q=0.15 Y= 160 score=2.8200329031 r^2 ratio=1.42841627 failure=0.0008651
+q=0.15 Y= 320 score=2.8269453445 r^2 ratio=1.00859810 failure=7.721e-07
+q=0.15 Y= 640 score=2.8280584715 r^2 ratio=1.00371955 failure=6.054e-13
+q=0.15 Y=1280 score=2.8283351285 r^2 ratio=1.00190024 failure=3.694e-25
+q=0.15 Y=2560 score=2.8284041473 r^2 ratio=1.00096019 failure=1.37e-49
+q=0.10 Y=  10 score=0.5649942079 r^2 ratio=1.57925081 failure=0.6879
+q=0.10 Y=  20 score=0.9400751996 r^2 ratio=5.27019164 failure=0.6219
+q=0.10 Y=  40 score=1.5432943610 r^2 ratio=14.34668159 failure=0.4362
+q=0.10 Y=  80 score=2.2404431636 r^2 ratio=26.25602244 failure=0.2014
+q=0.10 Y= 160 score=2.7049786904 r^2 ratio=22.05002230 failure=0.04172
+q=0.10 Y= 320 score=2.8220273980 r^2 ratio=4.57240687 failure=0.001765
+q=0.10 Y= 640 score=2.8280670402 r^2 ratio=1.02907710 failure=3.137e-06
+q=0.10 Y=1280 score=2.8283394809 r^2 ratio=1.00190084 failure=9.876e-12
+q=0.10 Y=2560 score=2.8284052344 r^2 ratio=1.00096026 failure=9.771e-23
+PASS 36 examples, exact first-success rule, independent integrals
